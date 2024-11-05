@@ -14,6 +14,10 @@
 -   Implementation address: [0xE98fc808E8aE8025a1D17d6F4Fbc3Df226788438](https://amoy.polygonscan.com/address/0xE98fc808E8aE8025a1D17d6F4Fbc3Df226788438)
 -   Proxy admin address: [0x9eA2a15715629A67f08815CDf6608E35A2371691](https://amoy.polygonscan.com/address/0x9eA2a15715629A67f08815CDf6608E35A2371691)
 
+### Fx State Child Tunnel
+
+-   Address: [0xDC5e26af83c1694A655beBe22689f12A42573d94](https://amoy.polygonscan.com/address/0xDC5e26af83c1694A655beBe22689f12A42573d94)
+
 ### Fx Child
 
 -   Address: [0xE5930336866d0388f0f745A2d9207C7781047C0f](https://amoy.polygonscan.com/address/0xE5930336866d0388f0f745A2d9207C7781047C0f)
